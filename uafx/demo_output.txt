@@ -1,0 +1,22 @@
+=========================GROUP 0=========================
+#########Summary#########
+LOC 0:
+(u'test_uafx_demo.c', 16, u'entry0')
+LOC 1:
+(u'test_uafx_demo.c', 32, u'entry3')
+#########################
+
+++++++++++++++++WARN 0++++++++++++++++
+UAFDetector
+Flow: Con
+****LOC 0****
+#####CTX##### entry0
+entry0 (test_uafx_demo.c@11)
+#####INST#####
+test_uafx_demo.c@16 (entry0 :   call void @free(i8* noundef %1) #10, !dbg !68)
+
+****LOC 1****
+#####CTX##### entry3
+entry3 (test_uafx_demo.c@32)
+#####INST#####
+test_uafx_demo.c@32 (entry3 :   %2 = load i8, i8* %1, align 1, !dbg !97, !tbaa !90)

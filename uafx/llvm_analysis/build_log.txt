@@ -1,0 +1,82 @@
+./src/main.cpp:10:10: fatal error: 'llvm/Transforms/IPO/PassManagerBuilder.h' file not found
+   10 | #include "llvm/Transforms/IPO/PassManagerBuilder.h"
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+[*] Trying to Run Cmake
+mkdir: cannot create directory ‘build_dir’: File exists
+CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.5 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value or use a ...<max> suffix to tell
+  CMake that the project does not need compatibility with older versions.
+
+
+-- Configuring done (0.9s)
+-- Generating done (0.9s)
+-- Build files have been written to: /mnt/c/Users/Dhruvik/Desktop/CNS/uafx/llvm_analysis/MainAnalysisPasses/build_dir
+[*] Trying to make
+[  2%] Building CXX object Utils/CMakeFiles/Utils.dir/src/CFGUtils.cpp.o
+[  6%] Building CXX object Utils/CMakeFiles/Utils.dir/src/InstructionUtils.cpp.o
+[  6%] Building CXX object Customizations/CMakeFiles/Customizations.dir/src/FunctionChecker.cpp.o
+[ 11%] Building CXX object Utils/CMakeFiles/Utils.dir/src/Constraint.cpp.o
+[ 11%] Building CXX object LinuxKernelCustomizations/CMakeFiles/LinuxKernelCustomizations.dir/src/KernelFunctionChecker.cpp.o
+In file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx/llvm_analysis/MainAnalysisPasses/Utils/src/InstructionUtils.cpp:6:
+In file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx_deps/llvm/llvm-project-llvmorg-14.0.4/llvm/include/llvm/IR/CFG.h:26:
+In file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx_deps/llvm/llvm-project-llvmorg-14.0.4/llvm/include/llvm/IR/Function.h:25:
+In file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx_deps/llvm/llvm-project-llvmorg-14.0.4/llvm/include/llvm/IR/Argument.h:18:
+/mnt/c/Users/Dhruvik/Desktop/CNS/uafx_deps/llvm/llvm-project-llvmorg-14.0.4/llvm/include/llvm/IR/Attributes.h:74:14: fatal error: 'llvm/IR/Attributes.inc' file not found
+   74 |     #include "llvm/IRIn file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx/llvm_analysis/MainAnalysisPasses/Utils/src/CFGUtils.cpp/AIn file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx/llvm_analysis/MainAnalysisPasses/Utils/src/Constraint.cpp:5tt:1:
+In file included from ri:
+In file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx/llvm_analysis/MainAnalysisPasses/Utils/include/CFGUtils.h:bu/mnt/c/Users/Dhruvik/Desktop/CNS/uafx/llvm_analysis/MainAnalysisPasses/Utils/include/Constraint.h:10:
+te4:
+In file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx_deps/llvm/llvm-project-llvmorg-14.0.4/llvm/include/llvm/IR/CFG.hs.In file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx/llvm_analysis/MainAnalysisPasses/Utils/include/CFGUtils.h:26in:10:
+In file included from c":
+In file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx_deps/llvm/llvm-project-llvmorg-14.0.4/llvm/include/llvm/IR/Function.h:
+      /mnt/c/Users/Dhruvik/Desktop/CNS/uafx_deps/llvm/llvm-project-llvmorg-14.0.4/llvm/include/llvm/IR/CFG.h:25:
+|              ^~~~~~~~~~~~~~~~~~~~~~~~26:
+In file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx_deps/llvm/llvm-project-llvmorg-14.0.4/llvm/include/llvm/IR/Argument.h
+In file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx_deps/llvm/llvm-project-llvmorg-14.0.4/llvm/include/llvm/IR/Function.h:18:25:
+/mnt/c/Users/Dhruvik/Desktop/CNS/uafx_deps/llvm/llvm-project-llvmorg-14.0.4/llvm/include/llvm/IR/Attributes.h:
+In file included from :74/mnt/c/Users/Dhruvik/Desktop/CNS/uafx_deps/llvm/llvm-project-llvmorg-14.0.4/llvm/include/llvm/IR/Argument.h::1418:
+: /mnt/c/Users/Dhruvik/Desktop/CNS/uafx_deps/llvm/llvm-project-llvmorg-14.0.4/llvm/include/llvm/IR/Attributes.h:fatal error: 'llvm/IR/Attributes.inc' file not found74:
+14:   74 fatal error:  |  'llvm/IR/Attributes.inc' file not found
+     74 # |  in  cl #udine cl"ludlve m/"lIRlv/Am/ttIRri/Abuttteris.buintec"s.
+      in| c"             ^~~~~~~~~~~~~~~~~~~~~~~~
+
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx/llvm_analysis/MainAnalysisPasses/Customizations/src/FunctionChecker.cpp:4:
+In file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx/llvm_analysis/MainAnalysisPasses/Customizations/include/FunctionChecker.h:10:
+In file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx_deps/llvm/llvm-project-llvmorg-14.0.4/llvm/include/llvm/Analysis/AliasSetTracker.h:26:
+In file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx_deps/llvm/llvm-project-llvmorg-14.0.4/llvm/include/llvm/IR/PassManager.h:45:
+In file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx_deps/llvm/llvm-project-llvmorg-14.0.4/llvm/include/llvm/IR/Function.h:25:
+In file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx_deps/llvm/llvm-project-llvmorg-14.0.4/llvm/include/llvm/IR/Argument.h:18:
+/mnt/c/Users/Dhruvik/Desktop/CNS/uafx_deps/llvm/llvm-project-llvmorg-14.0.4/llvm/include/llvm/IR/Attributes.h:74:14: fatal error: 'llvm/IR/Attributes.inc' file not found
+   74 |     #include "llvm/IR/Attributes.inc"
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx/llvm_analysis/MainAnalysisPasses/LinuxKernelCustomizations/src/KernelFunctionChecker.cpp:4:
+In file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx/llvm_analysis/MainAnalysisPasses/LinuxKernelCustomizations/include/KernelFunctionChecker.h:9:
+In file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx/llvm_analysis/MainAnalysisPasses/LinuxKernelCustomizations/../Customizations/include/FunctionChecker.h:10:
+In file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx_deps/llvm/llvm-project-llvmorg-14.0.4/llvm/include/llvm/Analysis/AliasSetTracker.h:26:
+In file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx_deps/llvm/llvm-project-llvmorg-14.0.4/llvm/include/llvm/IR/PassManager.h:45:
+In file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx_deps/llvm/llvm-project-llvmorg-14.0.4/llvm/include/llvm/IR/Function.h:25:
+In file included from /mnt/c/Users/Dhruvik/Desktop/CNS/uafx_deps/llvm/llvm-project-llvmorg-14.0.4/llvm/include/llvm/IR/Argument.h:18:
+/mnt/c/Users/Dhruvik/Desktop/CNS/uafx_deps/llvm/llvm-project-llvmorg-14.0.4/llvm/include/llvm/IR/Attributes.h:74:14: fatal error: 'llvm/IR/Attributes.inc' file not found
+   74 |     #include "llvm/IR/Attributes.inc"
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+1 error generated.
+make[2]: *** [Utils/CMakeFiles/Utils.dir/build.make:76: Utils/CMakeFiles/Utils.dir/src/CFGUtils.cpp.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+make[2]: *** [Utils/CMakeFiles/Utils.dir/build.make:90: Utils/CMakeFiles/Utils.dir/src/InstructionUtils.cpp.o] Error 1
+1 error generated.
+make[2]: *** [Utils/CMakeFiles/Utils.dir/build.make:104: Utils/CMakeFiles/Utils.dir/src/Constraint.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:235: Utils/CMakeFiles/Utils.dir/all] Error 2
+make[1]: *** Waiting for unfinished jobs....
+1 error generated.
+make[2]: *** [Customizations/CMakeFiles/Customizations.dir/build.make:76: Customizations/CMakeFiles/Customizations.dir/src/FunctionChecker.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:261: Customizations/CMakeFiles/Customizations.dir/all] Error 2
+1 error generated.
+make[2]: *** [LinuxKernelCustomizations/CMakeFiles/LinuxKernelCustomizations.dir/build.make:76: LinuxKernelCustomizations/CMakeFiles/LinuxKernelCustomizations.dir/src/KernelFunctionChecker.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:287: LinuxKernelCustomizations/CMakeFiles/LinuxKernelCustomizations.dir/all] Error 2
+make: *** [Makefile:91: all] Error 2

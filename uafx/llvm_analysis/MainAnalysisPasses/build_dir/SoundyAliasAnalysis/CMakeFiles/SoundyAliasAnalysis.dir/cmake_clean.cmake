@@ -1,0 +1,43 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/AliasAnalysisVisitor.cpp.o"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/AliasAnalysisVisitor.cpp.o.d"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/AliasFuncHandlerCallback.cpp.o"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/AliasFuncHandlerCallback.cpp.o.d"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/AliasObject.cpp.o"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/AliasObject.cpp.o.d"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/CallbackAnalysisVisitor.cpp.o"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/CallbackAnalysisVisitor.cpp.o.d"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/GlobalVisitor.cpp.o"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/GlobalVisitor.cpp.o.d"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/LocksetAnalysisVisitor.cpp.o"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/LocksetAnalysisVisitor.cpp.o.d"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/ModuleState.cpp.o"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/ModuleState.cpp.o.d"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/PathAnalysisVisitor.cpp.o"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/PathAnalysisVisitor.cpp.o.d"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/PointsToUtils.cpp.o"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/PointsToUtils.cpp.o.d"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/SoundyAliasAnalysis.cpp.o"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/SoundyAliasAnalysis.cpp.o.d"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/TaintUtils.cpp.o"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/TaintUtils.cpp.o.d"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/Trait.cpp.o"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/Trait.cpp.o.d"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/TraitAnalysisVisitor.cpp.o"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/TraitAnalysisVisitor.cpp.o.d"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/bug_detectors/BugDetectorDriver.cpp.o"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/bug_detectors/BugDetectorDriver.cpp.o.d"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/bug_detectors/GlobalVariableRaceDetector.cpp.o"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/bug_detectors/GlobalVariableRaceDetector.cpp.o.d"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/bug_detectors/UAFDetector.cpp.o"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/bug_detectors/UAFDetector.cpp.o.d"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/bug_detectors/warnings/VulnerabilityWarning.cpp.o"
+  "CMakeFiles/SoundyAliasAnalysis.dir/src/bug_detectors/warnings/VulnerabilityWarning.cpp.o.d"
+  "libSoundyAliasAnalysis.pdb"
+  "libSoundyAliasAnalysis.so"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/SoundyAliasAnalysis.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
